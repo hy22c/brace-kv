@@ -4,6 +4,9 @@ Code and data for the paper by Hyunjin Yi, Oteo Mamo, Olga Kogiou, Guang Wang, a
 
 Download `brace-kv-code.tgz` and `brace-kv-data.tgz` from the [Releases](../../releases) page, extract both into the same directory, and follow `brace-kv-code/README.md`. The CPU reproduction regenerates every table and figure in the paper from the stored results without a GPU. `SHA256SUMS` lists checksums for both archives.
 
+Accepted to Findings of EACL 2027.
+[Author's version (PDF)](./brace-kv.pdf)
+
 ## Citation
 
     @inproceedings{yi-etal-2027-brace-kv,
